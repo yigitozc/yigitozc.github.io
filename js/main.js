@@ -139,13 +139,13 @@
         tags: [],
       },
       {
-        title: { en: "Robotaxi: Original Vehicle", tr: "Robotaksi Özgün" },
-        role: { en: "Simulation", tr: "Simülasyon" },
+        title: { en: "Robotaxi: Ready-made Vehicle", tr: "Robotaksi Hazır Araç" },
+        role: { en: "Simulation · Vehicle kinematics", tr: "Simülasyon · Araç kinematiği" },
         text: {
-          en: "I am currently building a real-time simulation in CARLA, connected to the autonomy stack through a ROS 2 bridge.",
-          tr: "Şu anda CARLA üzerinde, otonom sürüş yazılımına ROS 2 köprüsüyle bağlı gerçek zamanlı bir simülasyon geliştiriyorum.",
+          en: "Competing in the ready-made vehicle category. I work on simulation and vehicle kinematics, including a real-time CARLA simulation connected to the autonomy stack through a ROS 2 bridge.",
+          tr: "Hazır araç kategorisinde yarışıyoruz. Simülasyon ve araç kinematiği üzerine çalışıyorum; otonom sürüş yazılımına ROS 2 köprüsüyle bağlı, CARLA üzerinde gerçek zamanlı simülasyon da bunun parçası.",
         },
-        tags: ["CARLA", "ROS 2", "Python", "Blender"],
+        tags: ["CARLA", "ROS 2", "Python", "Vehicle kinematics"],
       },
     ],
     projects: [
