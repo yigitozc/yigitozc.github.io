@@ -274,8 +274,6 @@
 
     $("#about-text").innerHTML = data.about.map((p) => `<p>${esc(L(p))}</p>`).join("");
     $("#tech-list").innerHTML = data.tech.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(L(v))}</dd></div>`).join("");
-    const cv = lang === "tr" ? "Yigit_Ozcelik_CV_TR.pdf" : "Yigit_Ozcelik_CV.pdf";
-    $("#cv-link").setAttribute("href", "assets/" + cv);
     $("#facts").innerHTML = data.facts.map(([k, v]) => `<div><dt>${esc(t(k))}</dt><dd>${esc(L(v))}</dd></div>`).join("");
     $("#education").innerHTML = data.education.map(rowCard).join("");
     $("#experience-list").innerHTML = data.experience.map(rowCard).join("");
