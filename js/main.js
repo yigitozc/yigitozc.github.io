@@ -194,8 +194,9 @@
     certs: [
       {
         tile: "MTA",
-        title: { en: "Certificate of Appreciation", tr: "Teşekkür Belgesi" },
-        meta: { en: "TÜBİTAK National Technology Workshops · November Break Training · 16–22 Nov 2026", tr: "TÜBİTAK Milli Teknoloji Atölyeleri · Kasım Ara Tatili Eğitimi · 16–22 Kasım 2026" },
+        title: { en: "November Break Training", tr: "Kasım Ara Tatili Eğitimi" },
+        meta: { en: "TÜBİTAK National Technology Workshops, Ankara University · 16–22 Nov 2026", tr: "TÜBİTAK Milli Teknoloji Atölyeleri, Ankara Üniversitesi · 16–22 Kasım 2026" },
+        text: { en: "Certificate of appreciation for taking part as an instructor.", tr: "Eğitmen olarak katılım için teşekkür belgesi." },
       },
       {
         tile: "PY",
