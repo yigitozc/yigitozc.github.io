@@ -24,24 +24,28 @@
     ],
     tech: [
       ["Python", {
-        en: "ROS 2 nodes and simulation tooling: an infinite-seed Gazebo test field with batch runs across many seeds, Gazebo vehicle models generated from Blender meshes, and camera and control tools around a CARLA and ROS 2 bridge.",
-        tr: "ROS 2 düğümleri ve simülasyon araçları: çok sayıda tohumda toplu koşulan, sonsuz tohumlu Gazebo test sahası; Blender mesh'lerinden Gazebo araç modeli üretimi; CARLA ve ROS 2 köprüsü etrafında kamera ve kontrol araçları.",
+        en: "ROS 2 nodes and simulation tooling: Gazebo model generators from STEP and Blender sources, an infinite-seed Gazebo test field with batch scoring, Lanelet2 to OpenDRIVE map generation and a CARLA bridge with a 1:1 vehicle physics profile.",
+        tr: "ROS 2 düğümleri ve simülasyon araçları: STEP ve Blender kaynaklarından Gazebo model üreticileri, toplu puanlamalı sonsuz tohumlu Gazebo test sahası, Lanelet2'den OpenDRIVE harita üretimi ve 1:1 araç fizik profiline sahip CARLA köprüsü.",
+      }],
+      ["C++", {
+        en: "Gazebo plugins for track-to-ground contact and sliding obstacles in the unmanned ground vehicle simulation.",
+        tr: "İnsansız kara aracı simülasyonunda palet-zemin teması ve kayar engeller için Gazebo eklentileri.",
       }],
       ["ROS 2", {
-        en: "Autonomous bus-stop manoeuvre and the system architecture of the Robotaxi stack: perception, localization, Lanelet2 planning and CAN control.",
-        tr: "Robotaksi yazılımında otonom durak manevrası ve algı, konumlama, Lanelet2 planlama ile CAN kontrolünden oluşan sistem mimarisi.",
+        en: "Autonomous bus-stop manoeuvre and the architecture of the Robotaxi stack; ROS 2 packages with launch files, RViz setups and mission chains for the UGV simulations.",
+        tr: "Robotaksi yazılımında otonom durak manevrası ve sistem mimarisi; İKA simülasyonları için launch dosyaları, RViz düzenleri ve görev zincirleri içeren ROS 2 paketleri.",
       }],
       ["TypeScript · React", {
-        en: "Frontend of the MTA tracking system: a progressive web app with TanStack Router and Query, React Hook Form with Zod validation, Tailwind CSS and Keycloak sign-in.",
-        tr: "MTA takip sisteminin frontend'i: TanStack Router ve Query, Zod doğrulamalı React Hook Form, Tailwind CSS ve Keycloak girişi içeren progresif web uygulaması.",
+        en: "Frontend of the MTA tracking platform across 17 merged pull requests: Keycloak PKCE sign-in, TanStack Router and Query, React Hook Form with Zod, Vitest and Playwright tests.",
+        tr: "17 birleştirilmiş pull request ile MTA takip platformunun frontend'i: Keycloak PKCE girişi, TanStack Router ve Query, Zod ile React Hook Form, Vitest ve Playwright testleri.",
       }],
       ["JavaScript · Canvas", {
-        en: "The simulation on this page, with lidar ray casting, an occupancy grid, A* and path tracking and no libraries; also the MTA inventory app.",
-        tr: "Bu sayfadaki simülasyon: kütüphane kullanmadan LiDAR ışın izleme, doluluk ızgarası, A* ve yol takibi; ayrıca MTA malzeme takip uygulaması.",
+        en: "The simulation on this page: lidar ray casting, an occupancy grid, frontier selection, A* replanning and path tracking, with no libraries.",
+        tr: "Bu sayfadaki simülasyon: kütüphane kullanmadan LiDAR ışın izleme, doluluk ızgarası, sınır seçimi, A* ile yeniden planlama ve yol takibi.",
       }],
       ["Blender", {
-        en: "3D model of the unmanned ground vehicle, carried into the Gazebo simulation.",
-        tr: "İnsansız kara aracının 3D modeli; Gazebo simülasyonuna aktarıldı.",
+        en: "Vehicle models for the UGV and Advanced Autonomous Systems simulations, kept in sync with Gazebo, and textured track surfaces for CARLA.",
+        tr: "İKA ve İleri Otonom Sistemler simülasyonları için Gazebo ile eşitlenen araç modelleri ve CARLA için dokulu pist yüzeyleri.",
       }],
     ],
     facts: [
@@ -61,12 +65,12 @@
       {
         tile: "MTA",
         title: { en: "National Technology Workshop (MTA)", tr: "Milli Teknoloji Atölyesi (MTA)" },
-        meta: { en: "Workshop tracking system · Frontend development · Sep 2026 – present", tr: "Atölye takip sistemi · Frontend geliştirme · Eylül 2026 – devam ediyor" },
+        meta: { en: "Workshop tracking platform · Frontend developer · Sep 2026 – present", tr: "Atölye takip platformu · Frontend geliştirici · Eylül 2026 – devam ediyor" },
         text: {
-          en: "I work on the frontend of the workshop's tracking system, a progressive web app where students request materials and workshop staff manage approvals and hand-overs.",
-          tr: "Atölyenin takip sisteminin frontend tarafında çalışıyorum: öğrencilerin malzeme talep ettiği, atölye çalışanlarının onay ve teslim süreçlerini yönettiği bir progresif web uygulaması.",
+          en: "I build the frontend of the workshop's tracking platform, a React and TypeScript progressive web app, across 17 merged pull requests: the Keycloak (OIDC, PKCE) sign-in shell and Gateway API client, the student catalog with tag search, request, loan and return flows, and the staff area for product management, approval and hand-over. I also added coordinator account approval and role assignment, an in-app notification inbox, status and error mapping for requests, an Excel import preview with row-level validation and a damaged-return maintenance flow, all covered by Vitest and Playwright tests in GitHub Actions CI against OpenAPI contracts.",
+          tr: "Atölyenin takip platformunun React ve TypeScript tabanlı progresif web uygulaması frontend'ini 17 birleştirilmiş pull request ile geliştiriyorum: Keycloak (OIDC, PKCE) giriş kabuğu ve Gateway API istemcisi, etiket aramalı öğrenci kataloğu, talep, ödünç ve iade akışları, ürün yönetimi, onay ve teslim içeren personel alanı. Bunlara ek olarak koordinatör hesap onayı ve rol ataması, uygulama içi bildirim kutusu, talepler için durum ve hata eşlemesi, satır bazında doğrulamalı Excel içe aktarma önizlemesi ve hasarlı iade sonrası bakım akışını ekledim; hepsi OpenAPI sözleşmelerine göre, GitHub Actions CI'da Vitest ve Playwright testleriyle doğrulanıyor.",
         },
-        tags: ["React", "TypeScript", "Vite", "TanStack", "Tailwind CSS", "Keycloak"],
+        tags: ["React", "TypeScript", "TanStack", "React Hook Form", "Zod", "Tailwind CSS", "Keycloak", "Vitest", "Playwright"],
       },
     ],
     competitions: [
@@ -111,21 +115,21 @@
     activeProjects: [
       {
         title: { en: "Unmanned Ground Vehicle (İKA)", tr: "İnsansız Kara Aracı (İKA)" },
-        role: { en: "Team captain", tr: "Takım kaptanı" },
+        role: { en: "Team captain · Simulation", tr: "Takım kaptanı · Simülasyon" },
         text: {
-          en: "TEKNOFEST unmanned ground vehicle project. As team captain I take part across the whole process, and the vehicle's simulation is my own area: I modelled the vehicle in Blender and generate its Gazebo model for the competition course with Python.",
-          tr: "TEKNOFEST İnsansız Kara Aracı projesi. Takım kaptanı olarak projenin genel sürecinde yer alıyorum; aracın simülasyon kısmı da bende: aracı Blender'da modelledim, yarışma parkuru için Gazebo modelini Python ile üretiyorum.",
+          en: "TEKNOFEST unmanned ground vehicle project. I lead the team and own the simulation: a ROS 2 Gazebo package for the ATV and tracked variants, with Python generators that turn STEP and Blender models into Gazebo models, C++ plugins for track contact and sliding obstacles, 3D LiDAR and camera placement checked by ray-occlusion analysis and a scripted mission chain on the competition course.",
+          tr: "TEKNOFEST İnsansız Kara Aracı projesi. Takımı yönetiyor, simülasyonu üstleniyorum: ATV ve paletli varyantlar için ROS 2 Gazebo paketi; STEP ve Blender modellerini Gazebo modeline çeviren Python üreticiler, palet teması ve kayar engeller için C++ eklentiler, ışın kapanma analiziyle doğrulanan 3D LiDAR ve kamera yerleşimi ve yarışma parkurunda betikli görev zinciri.",
         },
-        tags: ["ROS 2", "Gazebo", "Blender", "Python"],
+        tags: ["ROS 2", "Gazebo", "C++", "Python", "Blender", "3D LiDAR"],
       },
       {
         title: { en: "Advanced Autonomous Systems", tr: "İleri Otonom Sistemler" },
         role: { en: "Simulation · Route planning", tr: "Simülasyon · Rota planlama" },
         text: {
-          en: "TEKNOFEST Advanced Autonomous Systems project. I work on simulation and route planning. I built an infinite-seed simulation in Gazebo and RViz: every seed generates a different 50×50 m rubble field with its own corridors, and a batch runner scores the driver across as many seeds as needed.",
-          tr: "TEKNOFEST İleri Otonom Sistemler projesi. Simülasyon ve rota planlama kısımlarıyla uğraşıyorum. Gazebo ve RViz üzerinde sonsuz tohumlu bir simülasyon geliştirdim: her tohum kendi koridorlarıyla farklı bir 50×50 m moloz sahası üretiyor, toplu koşucu da sürücüyü istenen sayıda tohumda sınayıp puanlıyor.",
+          en: "TEKNOFEST Advanced Autonomous Systems project. I adapted our ATV design to the specification as a Gazebo model (5.48 kg against a 10 kg limit, 15° ramps climbed in simulation) and built an infinite-seed test field: every seed generates a new 50×50 m rubble course with its own corridors, and a batch runner scores the driver across as many seeds as needed.",
+          tr: "TEKNOFEST İleri Otonom Sistemler projesi. ATV tasarımımızı şartnameye göre Gazebo modeline uyarladım (10 kg sınırına karşı 5,48 kg, simülasyonda 15° rampa) ve sonsuz tohumlu bir test sahası kurdum: her tohum kendi koridorlarıyla yeni bir 50×50 m moloz parkuru üretiyor, toplu koşucu da sürücüyü istenen sayıda tohumda puanlıyor.",
         },
-        tags: ["ROS 2", "Gazebo", "RViz", "Python", "Hybrid A*"],
+        tags: ["ROS 2", "Gazebo", "RViz", "Blender", "Python", "Hybrid A*"],
       },
       {
         title: { en: "Swarm UAV", tr: "Sürü İHA" },
@@ -142,34 +146,31 @@
         title: { en: "Robotaxi: Ready-made Vehicle", tr: "Robotaksi Hazır Araç" },
         role: { en: "Simulation · Vehicle kinematics", tr: "Simülasyon · Araç kinematiği" },
         text: {
-          en: "Competing in the ready-made vehicle category. I work on simulation and vehicle kinematics, including a real-time CARLA simulation with a track model built in Blender, connected to the autonomy stack through a ROS 2 bridge.",
-          tr: "Hazır araç kategorisinde yarışıyoruz. Simülasyon ve araç kinematiği üzerine çalışıyorum; pist modelini Blender'da hazırladığımız, otonom sürüş yazılımına ROS 2 köprüsüyle bağlı, CARLA üzerinde gerçek zamanlı simülasyon da bunun parçası.",
+          en: "Competing in the ready-made vehicle category. I built a CARLA–ROS 2 bridge with a 1:1 BEE1 physics profile (1.86 m wheelbase, steering limits, mass, motor torque, gear ratio, acceleration limits) and sensor poses converted to the ROS frame, and generated the CARLA map from the Lanelet2 track: 243 roads and 21 junctions at 1.3 cm RMS error, with track surfaces textured in Blender.",
+          tr: "Hazır araç kategorisinde yarışıyoruz. BEE1'in 1:1 fizik profiline (1,86 m dingil, direksiyon sınırları, kütle, motor torku, dişli oranı, ivme sınırları) ve ROS çerçevesine çevrilmiş sensör pozlarına sahip bir CARLA–ROS 2 köprüsü geliştirdim; CARLA haritasını Lanelet2 pistinden ürettim: 1,3 cm RMS hatayla 243 yol ve 21 kavşak, yüzeyleri Blender'da dokulandı.",
         },
-        tags: ["CARLA", "Blender", "ROS 2", "Python", "Vehicle kinematics"],
+        tags: ["CARLA", "ROS 2", "Python", "Lanelet2", "OpenDRIVE", "Blender", "Vehicle kinematics"],
       },
     ],
     projects: [
       {
-        title: { en: "MTA Workshop Inventory", tr: "MTA Atölye Malzeme Takip Sistemi" },
+        title: { en: "Personal portfolio website", tr: "Kişisel portfolyo sitesi" },
         text: {
-          en: "Simplified inventory and request system for the workshop. Students request parts, and coordinators approve and hand them out.",
-          tr: "Atölye için sadeleştirilmiş malzeme ve talep sistemi. Öğrenciler talep oluşturur, koordinatörler onaylayıp teslim eder.",
+          en: "This site, written in plain HTML, CSS and JavaScript. Its canvas simulation implements frontier exploration with lidar ray casting, an occupancy grid, A* replanning and path tracking. The site is bilingual with light and dark themes, a GitHub Actions job renders my profile's activity radar from the GraphQL API, and the CV is generated from Python with headless Chrome.",
+          tr: "Saf HTML, CSS ve JavaScript ile yazılmış bu site. Canvas simülasyonu; LiDAR ışın izleme, doluluk ızgarası, A* ile yeniden planlama ve yol takibiyle sınır tabanlı keşfi uyguluyor. Site iki dilli ve açık/koyu temalı; bir GitHub Actions işi profilimdeki aktivite radarını GraphQL API'sinden çiziyor, CV de Python ve headless Chrome ile üretiliyor.",
         },
-        tags: ["HTML", "CSS", "JavaScript"],
-        link: "https://github.com/yigitozc/mta-atolye-takip",
-      },
-      {
-        title: { en: "Personal website", tr: "Kişisel web sitesi" },
-        text: {
-          en: "This site. The simulation at the top implements frontier-based exploration: lidar ray casting, an occupancy grid, A* replanning and path tracking, with no libraries.",
-          tr: "Bu site. Üstteki simülasyon sınır tabanlı keşfi uyguluyor: LiDAR ışın izleme, doluluk ızgarası, A* ile yeniden planlama ve yol takibi; harici kütüphane kullanılmadan.",
-        },
-        tags: ["HTML", "CSS", "JavaScript", "Canvas"],
+        tags: ["JavaScript", "Canvas", "HTML", "CSS", "Python", "GitHub Actions"],
         link: "https://github.com/yigitozc/yigitozc.github.io",
       },
-    ],
-    // Described on the site, but their source code is not published.
-    otherProjects: [
+      {
+        title: { en: "MTA Workshop Inventory", tr: "MTA Atölye Malzeme Takip Sistemi" },
+        text: {
+          en: "Simplified inventory and request app for the workshop: students request parts, coordinators approve and hand them out. Built with HTML, CSS and JavaScript, with data kept in browser storage.",
+          tr: "Atölye için sadeleştirilmiş malzeme ve talep uygulaması: öğrenciler talep oluşturur, koordinatörler onaylayıp teslim eder. HTML, CSS ve JavaScript ile yazıldı, veriler tarayıcı depolamasında tutuluyor.",
+        },
+        tags: ["HTML", "CSS", "JavaScript", "localStorage"],
+        link: "https://github.com/yigitozc/mta-atolye-takip",
+      },
       {
         title: { en: "Edge AI Perception Pod", tr: "Edge AI Otonom Algı Podu" },
         text: {
@@ -177,14 +178,6 @@
           tr: "HackAntarktika projesi: kutup saha koşulları için uç yapay zekâ (edge AI) tabanlı bir algı modülü. Fikrin ayrıntıları paylaşılmıyor.",
         },
         tags: ["Edge AI"],
-      },
-      {
-        title: { en: "MTA Tracking Platform", tr: "MTA Takip Platformu" },
-        text: {
-          en: "Team project and the full-scale workshop tracking system, with a separate frontend, an API gateway, a Java backend and end-to-end tests. I work on the frontend.",
-          tr: "Atölye takip sisteminin tam ölçekli sürümü olan takım projesi: ayrı frontend, API gateway, Java backend ve uçtan uca testler. Frontend tarafında çalışıyorum.",
-        },
-        tags: ["React", "TypeScript", "Java", "Playwright"],
       },
     ],
     skills: [
@@ -199,6 +192,11 @@
       { code: "JP", greet: "こんにちは", name: { en: "Japanese", tr: "Japonca" }, level: { en: "Elementary proficiency", tr: "Başlangıç seviyesi" }, w: 22 },
     ],
     certs: [
+      {
+        tile: "MTA",
+        title: { en: "Certificate of Appreciation", tr: "Teşekkür Belgesi" },
+        meta: { en: "TÜBİTAK National Technology Workshops · November Break Training · 16–22 Nov 2026", tr: "TÜBİTAK Milli Teknoloji Atölyeleri · Kasım Ara Tatili Eğitimi · 16–22 Kasım 2026" },
+      },
       {
         tile: "PY",
         title: { en: "Programming with Python", tr: "Python ile Programlama Eğitimi" },
@@ -250,12 +248,12 @@
     </article>`;
 
   const projectCard = (p, i) => {
-    const badge = p.role ? L(p.role) : p.tags.length === 0 ? "" : t(p.link ? "project.badgeOpen" : "project.badgePrivate");
+    const badge = p.role ? L(p.role) : "";
     return `
     <article class="card project lift reveal" ${delay(i)}>
       <div class="project-top">
         <h4>${esc(L(p.title))}</h4>
-        ${badge ? `<span class="badge${p.link || p.role ? " accent" : ""}">${esc(badge)}</span>` : ""}
+        ${badge ? `<span class="badge accent">${esc(badge)}</span>` : ""}
       </div>
       <p>${esc(L(p.text))}</p>
       ${p.tags.length ? tags(p.tags) : ""}
@@ -299,10 +297,8 @@
     $("#project-list").innerHTML = `
       <h3 class="label reveal">${esc(t("projects.active"))}</h3>
       <div class="project-grid thirds">${data.activeProjects.map(projectCard).join("")}</div>
-      <h3 class="label reveal">${esc(t("projects.open"))}</h3>
-      <div class="project-grid">${data.projects.map(projectCard).join("")}</div>
       <h3 class="label reveal">${esc(t("projects.other"))}</h3>
-      <div class="project-grid">${data.otherProjects.map(projectCard).join("")}</div>`;
+      <div class="project-grid trio">${data.projects.map(projectCard).join("")}</div>`;
     $("#skill-list").innerHTML = data.skills.map(([title, items], i) => `
       <div class="card skill-group lift reveal" ${delay(i)}>
         <h3>${esc(L(title))}</h3>

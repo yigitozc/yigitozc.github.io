@@ -276,6 +276,7 @@ h2 { font-family: var(--display); font-size: clamp(30px, 3.6vw, 42px); font-weig
 .project-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px; }
 .project-grid > * { grid-column: span 3; }
 .project-grid.thirds > :nth-child(n+3) { grid-column: span 2; }
+.project-grid.trio > * { grid-column: span 2; }
 #project-list > .label:first-child { margin-top: 0; }
 .project { display: flex; flex-direction: column; padding: 24px; }
 .project-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 10px; }
@@ -376,7 +377,7 @@ h2 { font-family: var(--display); font-size: clamp(30px, 3.6vw, 42px); font-weig
   .hero-sim figcaption { padding: 12px var(--gutter) 16px; }
   .about-grid, .contact-panel, .lang-grid { grid-template-columns: minmax(0, 1fr); }
   .about-grid { gap: 32px; }
-  .project-grid > *, .project-grid.thirds > :nth-child(n+3) { grid-column: 1 / -1; }
+  .project-grid > *, .project-grid.thirds > :nth-child(n+3), .project-grid.trio > * { grid-column: 1 / -1; }
 }
 
 @media (max-width: 620px) {
